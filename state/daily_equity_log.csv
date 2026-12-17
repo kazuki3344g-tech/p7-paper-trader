@@ -1,0 +1,2 @@
+date,equity_usd,drawdown_pct,regime,atk_ratio_pct,holding_atk,holding_def,executed,next_signal,qqq_vs_sma200_pct,sox_rsi2
+2026-12-17,10000.0,0.0,BEAR,70.0,CASH,CASH,HOLD,ATK:CASH / DEF:SHY,-4.24,92.56

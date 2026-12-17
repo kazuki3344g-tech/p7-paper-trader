@@ -1,0 +1,31 @@
+{
+  "last_processed_date": "2026-12-17",
+  "peak_equity": 10000.0,
+  "regime": "BEAR",
+  "in_soxl": false,
+  "soxl_hold_days": 0,
+  "def_holding": "SHY",
+  "atk_bucket": {
+    "cash": 7000.0,
+    "shares": {},
+    "avg_cost": {}
+  },
+  "def_bucket": {
+    "cash": 3000.0000000000005,
+    "shares": {},
+    "avg_cost": {}
+  },
+  "tax_state": {
+    "year": 2026,
+    "ytd_realized": 0.0,
+    "ytd_tax": 0.0,
+    "total_tax_paid": 0.0
+  },
+  "pending_action": {
+    "atk_weights": {},
+    "def_weights": {
+      "SHY": 1.0
+    },
+    "rebalance_70_30": false
+  }
+}
