@@ -42,3 +42,8 @@ jobs:
           else
             echo "No changes to commit."
           fi
+
+      - name: Send Discord notification
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python notify_discord.py
