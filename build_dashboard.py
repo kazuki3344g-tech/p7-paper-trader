@@ -52,7 +52,7 @@ def main() -> None:
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>P7 Paper Trader Dashboard</title>
+  <title>TQQQ/SOXL 70%＋防御30% 切替戦略</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <style>
     body {{ background:#0f172a; color:#f8fafc; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; margin:0; padding:14px; }}
@@ -72,7 +72,7 @@ def main() -> None:
 </head>
 <body>
   <div class="wrap">
-    <h2 style="margin:0 0 4px 0;">P7 ペーパートレード</h2>
+    <h1 style="margin:0 0 4px 0;font-size:1.35rem;">TQQQ/SOXL 70%＋防御30% 切替戦略</h1>
     <div style="font-size:0.8rem;color:#94a3b8;margin-bottom:12px;">最終更新: {latest['date']} | TQQQ_Cross30_Tol5pct</div>
 
     <div class="signal-box">

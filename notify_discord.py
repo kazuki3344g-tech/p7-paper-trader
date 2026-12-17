@@ -56,11 +56,11 @@ def main() -> None:
 
     if order_required:
         color = 0xF87171
-        title = f"🚨【要発注：翌営業日引け】{latest['date']} 引け確定"
+        title = f"🚨【要発注｜TQQQ/SOXL 70%＋防御30% 切替戦略】{latest['date']} 引け確定"
         desc = f"**翌営業日の実行内容**: `{next_sig}`"
     else:
         color = 0x34D399
-        title = f"【P7 ペーパートレード】{latest['date']} 引け確定"
+        title = f"【TQQQ/SOXL 70%＋防御30% 切替戦略】{latest['date']} 引け確定"
         desc = f"翌営業日アクション: 維持（`{next_sig}`）"
 
     payload = {
