@@ -1,5 +1,5 @@
 {
-  "last_processed_date": "2026-12-17",
+  "last_processed_date": "2026-12-18",
   "peak_equity": 10000.0,
   "regime": "BEAR",
   "in_soxl": false,
@@ -11,9 +11,13 @@
     "avg_cost": {}
   },
   "def_bucket": {
-    "cash": 3000.0000000000005,
-    "shares": {},
-    "avg_cost": {}
+    "cash": 0.0,
+    "shares": {
+      "SHY": 36.85472870121493
+    },
+    "avg_cost": {
+      "SHY": 81.40068061065674
+    }
   },
   "tax_state": {
     "year": 2026,
