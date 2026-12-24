@@ -24,7 +24,7 @@
 <body>
   <div class="wrap">
     <h1 style="margin:0 0 4px 0;font-size:1.35rem;">TQQQ/SOXL 70%＋防御30% 切替戦略</h1>
-    <div style="font-size:0.8rem;color:#94a3b8;margin-bottom:12px;">最終更新: 2026-12-22 | TQQQ_Cross30_Tol5pct</div>
+    <div style="font-size:0.8rem;color:#94a3b8;margin-bottom:12px;">最終更新: 2026-12-23 | TQQQ_Cross30_Tol5pct</div>
 
     <div class="signal-box">
       <div class="signal-title">翌営業日（t+1日引け）予約シグナル</div>
@@ -32,12 +32,12 @@
     </div>
 
     <div class="grid">
-      <div class="card"><div class="lbl">現在評価額（税引後）</div><div class="val">$9,987.08</div></div>
-      <div class="card"><div class="lbl">累計リターン / 前日比</div><div class="val">-0.13% <span style="font-size:0.85rem;color:#94a3b8;">(+0.00%)</span></div></div>
+      <div class="card"><div class="lbl">現在評価額（税引後）</div><div class="val">$9,988.18</div></div>
+      <div class="card"><div class="lbl">累計リターン / 前日比</div><div class="val">-0.12% <span style="font-size:0.85rem;color:#94a3b8;">(+0.01%)</span></div></div>
       <div class="card"><div class="lbl">レジーム / 攻撃枠比率</div><div class="val" style="color:#ef4444;">BEAR <span style="color:#f8fafc;">(70.1%)</span></div></div>
       <div class="card"><div class="lbl">保有銘柄（攻 / 防）</div><div class="val">CASH / SHY</div></div>
-      <div class="card"><div class="lbl">DD / 累計税額</div><div class="val">-0.13% <span style="font-size:0.85rem;color:#94a3b8;">($0)</span></div></div>
-      <div class="card"><div class="lbl">QQQ乖離 / ^SOX RSI(2)</div><div class="val">-1.16% / 21.9</div></div>
+      <div class="card"><div class="lbl">DD / 累計税額</div><div class="val">-0.12% <span style="font-size:0.85rem;color:#94a3b8;">($0)</span></div></div>
+      <div class="card"><div class="lbl">QQQ乖離 / ^SOX RSI(2)</div><div class="val">-1.31% / 48.6</div></div>
     </div>
 
     <div class="chart-card"><canvas id="eqChart" height="180"></canvas></div>
@@ -46,7 +46,8 @@
     <h3 style="margin:12px 0 8px 0;font-size:1rem;">直近10営業日履歴</h3>
     <table>
       <thead><tr><th>日付</th><th>評価額</th><th>DD</th><th>状態</th><th>攻/防</th><th>約定</th></tr></thead>
-      <tbody><tr><td>2026-12-22</td><td>$9,987.08</td><td>-0.13%</td><td>BEAR</td><td>CASH/SHY</td><td>HOLD</td></tr>
+      <tbody><tr><td>2026-12-23</td><td>$9,988.18</td><td>-0.12%</td><td>BEAR</td><td>CASH/SHY</td><td>HOLD</td></tr>
+<tr><td>2026-12-22</td><td>$9,987.08</td><td>-0.13%</td><td>BEAR</td><td>CASH/SHY</td><td>HOLD</td></tr>
 <tr><td>2026-12-21</td><td>$9,987.08</td><td>-0.13%</td><td>BEAR</td><td>CASH/SHY</td><td>HOLD</td></tr>
 <tr><td>2026-12-18</td><td>$9,998.50</td><td>-0.01%</td><td>BEAR</td><td>CASH/SHY</td><td>BUY SHY</td></tr>
 <tr><td>2026-12-17</td><td>$10,000.00</td><td>0.00%</td><td>BEAR</td><td>CASH/CASH</td><td>HOLD</td></tr>
@@ -55,15 +56,15 @@
   </div>
 
   <script>
-    const labels = ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"];
+    const labels = ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"];
     new Chart(document.getElementById('eqChart'), {
       type: 'line',
-      data: { labels, datasets: [{ label: 'Equity ($)', data: [10000.0, 9998.5, 9987.08, 9987.08], borderColor: '#10b981', tension: 0.1, fill: false }] },
+      data: { labels, datasets: [{ label: 'Equity ($)', data: [10000.0, 9998.5, 9987.08, 9987.08, 9988.18], borderColor: '#10b981', tension: 0.1, fill: false }] },
       options: { plugins: { legend: { labels: { color: '#f8fafc' } } }, scales: { x: { ticks: { color: '#94a3b8' } }, y: { ticks: { color: '#94a3b8' } } } }
     });
     new Chart(document.getElementById('ddChart'), {
       type: 'line',
-      data: { labels, datasets: [{ label: 'Drawdown (%)', data: [0.0, -0.01, -0.13, -0.13], borderColor: '#ef4444', tension: 0.1, fill: true, backgroundColor: 'rgba(239,68,68,0.15)' }] },
+      data: { labels, datasets: [{ label: 'Drawdown (%)', data: [0.0, -0.01, -0.13, -0.13, -0.12], borderColor: '#ef4444', tension: 0.1, fill: true, backgroundColor: 'rgba(239,68,68,0.15)' }] },
       options: { plugins: { legend: { labels: { color: '#f8fafc' } } }, scales: { x: { ticks: { color: '#94a3b8' } }, y: { ticks: { color: '#94a3b8' } } } }
     });
   </script>
